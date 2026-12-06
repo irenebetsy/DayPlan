@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2f7d6d">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <title>DayPlan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app"><p class="sub">Loading…</p></main>
+  <nav>
+    <a href="#/today" data-nav="today">Today</a>
+    <a href="#/tasks" data-nav="tasks">Tasks</a>
+    <a href="#/stats" data-nav="stats">Progress</a>
+  </nav>
+  <script src="sql-wasm.js"></script>
+  <script src="db.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
